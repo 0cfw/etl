@@ -57,6 +57,7 @@
     window.updateJbStats = function () {};
     window.toggleVisibility = function () {};
     window.getReloadAfterJbValue = function () { return false; };
+    window.isRtl = function () { return false; };
     window.isLocalIP = window.isLocalIP || function (ip) {
         return /^(127\.|192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.)/.test(ip);
     };
