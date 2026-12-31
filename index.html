@@ -1,267 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ETL Host - PS4 Exploit Host</title>
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/neon.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETL Host - PS4 Jailbreak</title>
+<link rel="stylesheet" href="styles/main.css?v=3">
+<link rel="stylesheet" href="styles/neon.css?v=3">
 </head>
 <body>
-    <!-- Japanese Background Elements -->
-    <div class="bg-container">
-        <div class="sakura-container" id="sakuraContainer"></div>
-        <div class="grid-overlay"></div>
-        <div class="gradient-overlay"></div>
+<div class="sakura-container" id="sakuraContainer"></div>
+<div class="bg-text">エレクトロ ネオン ホスト</div>
+
+<div class="wrap">
+  <header>
+    <div class="logo">ETL<small>HOST</small></div>
+    <a href="exploit.html" class="back">Exploit page &rarr;</a>
+  </header>
+
+  <h2 class="title">PS4 JAILBREAK</h2>
+  <p class="sub">Neon &amp; Japanese style host · powered by WebKitty</p>
+
+  <div class="card">
+    <h3>Select HEN Flavor</h3>
+    <div class="hen-grid">
+      <div class="hen-card" data-hen="standard">
+        <h4>PS4HEN</h4><p>Standard</p><span class="badge">Stable</span>
+      </div>
+      <div class="hen-card selected" data-hen="nexhen">
+        <h4>nexHEN</h4><p>Next Gen</p><span class="badge pink">Recommended</span>
+      </div>
+      <div class="hen-card" data-hen="goldhen">
+        <h4>GoldHEN</h4><p>Premium</p><span class="badge">GoldHEN</span>
+      </div>
     </div>
-
-    <!-- Animated Background Text -->
-    <div class="bg-text">
-        <span class="japanese-text">エレクトロ</span>
-        <span class="japanese-text">ネオン</span>
-        <span class="japanese-text">ホスト</span>
+    <div class="field" id="goldhenVersionContainer">
+      <label>GoldHEN version</label>
+      <select id="goldhenVersion">
+        <option value="6.00">v6.00</option><option value="6.01">v6.01</option>
+        <option value="6.02">v6.02</option><option value="6.03">v6.03</option>
+        <option value="6.04">v6.04</option><option value="6.05">v6.05</option>
+        <option value="6.06">v6.06</option><option value="6.07">v6.07</option>
+        <option value="6.08">v6.08</option>
+      </select>
     </div>
+  </div>
 
-    <!-- Main Container -->
-    <div class="main-container">
-        <!-- Header -->
-        <header class="header">
-            <div class="logo-container">
-                <div class="logo-icon">
-                    <svg viewBox="0 0 100 100" class="logo-svg">
-                        <circle cx="50" cy="50" r="45" class="logo-ring" />
-                        <path d="M30 50 L45 65 L70 35" class="logo-check" />
-                    </svg>
-                </div>
-                <h1 class="logo-text">
-                    <span class="logo-main">ETL</span>
-                    <span class="logo-sub">HOST</span>
-                </h1>
-            </div>
-            <nav class="nav">
-                <a href="#" class="nav-link active">Home</a>
-                <a href="exploit.html" class="nav-link" id="navExploit">Exploit</a>
-                <a href="#about" class="nav-link">About</a>
-            </nav>
-        </header>
+  <button class="btn" id="startExploitBtn">START EXPLOIT</button>
 
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-content">
-                <h2 class="hero-title">
-                    <span class="title-gradient">PS4 JAILBREAK</span>
-                    <span class="title-subtitle">EXPLOIT HOST</span>
-                </h2>
-                <p class="hero-description">
-                    A feature-rich WebKit exploit host with modern neon aesthetics
-                </p>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-value">14.05</span>
-                        <span class="stat-label">Max Firmware</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">20+</span>
-                        <span class="stat-label">Exploits</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">100%</span>
-                        <span class="stat-label">Free</span>
-                    </div>
-                </div>
-                <button class="cta-button" id="startExploitBtn">
-                    <span class="btn-text">START EXPLOIT</span>
-                    <span class="btn-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M8 5v14l11-7z"/>
-                        </svg>
-                    </span>
-                </button>
-            </div>
-            <div class="hero-visual">
-                <div class="ps4-icon">
-                    <svg viewBox="0 0 200 200" class="ps4-svg">
-                        <rect x="20" y="50" width="160" height="100" rx="10" class="ps4-body"/>
-                        <circle cx="70" cy="100" r="25" class="ps4-circle"/>
-                        <path d="M105 85 L130 100 L105 115" class="ps4-triangle"/>
-                        <rect x="135" y="90" width="25" height="20" class="ps4-square"/>
-                        <path d="M110 130 Q120 120 130 130" class="ps4-cross"/>
-                    </svg>
-                </div>
-            </div>
-        </section>
+  <footer>ETL Host LITE · <a href="https://github.com/ArabPixel/WebKitty" style="color:#00f5ff">WebKitty</a> (AGPL-3.0)</footer>
+</div>
 
-        <!-- HEN Selection Section -->
-        <section class="hen-section">
-            <h3 class="section-title">
-                <span class="title-icon">🔧</span>
-                Select HEN Flavor
-            </h3>
-            <div class="hen-grid">
-                <div class="hen-card" data-hen="hen" id="henCard">
-                    <div class="hen-icon">🎮</div>
-                    <h4>Standard HEN</h4>
-                    <p>Homebrew ENabler - Standard</p>
-                    <div class="hen-badge">Stable</div>
-                </div>
-                <div class="hen-card" data-hen="nexhen" id="nexhenCard">
-                    <div class="hen-icon">⚡</div>
-                    <h4>nexHEN</h4>
-                    <p>Next Generation HEN</p>
-                    <div class="hen-badge pink">Recommended</div>
-                </div>
-                <div class="hen-card" data-hen="goldhen" id="goldhenCard">
-                    <div class="hen-icon">👑</div>
-                    <h4>GoldHEN</h4>
-                    <p>Premium Features HEN</p>
-                    <div class="hen-badge">Premium</div>
-                </div>
-            </div>
-            <!-- GoldHEN Version Selector (hidden by default) -->
-            <div class="goldhen-version-container" id="goldhenVersionContainer">
-                <label class="version-label">GoldHEN Version:</label>
-                <select class="version-select" id="goldhenVersion">
-                    <option value="6.00">v6.00</option>
-                    <option value="6.01">v6.01</option>
-                    <option value="6.02">v6.02</option>
-                    <option value="6.03">v6.03</option>
-                    <option value="6.04">v6.04</option>
-                    <option value="6.05">v6.05</option>
-                    <option value="6.06">v6.06</option>
-                    <option value="6.07">v6.07</option>
-                    <option value="6.08">v6.08</option>
-                </select>
-            </div>
-        </section>
-
-        <!-- Firmware Support Section -->
-        <section class="firmware-section">
-            <h3 class="section-title">
-                <span class="title-icon">⚡</span>
-                Supported Firmware
-            </h3>
-            <div class="firmware-grid">
-                <div class="firmware-card">
-                    <span class="firmware-range">4.50 - 5.07</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">6.7x</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">7.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">8.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">9.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">10.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">11.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">12.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">13.xx</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">14.0x</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">14.04</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-                <div class="firmware-card">
-                    <span class="firmware-range">14.05</span>
-                    <span class="firmware-status supported">Supported</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- Features Section -->
-        <section class="features-section" id="about">
-            <h3 class="section-title">
-                <span class="title-icon">🚀</span>
-                Features
-            </h3>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
-                    <h4>Auto-Detection</h4>
-                    <p>Automatically detects console type and firmware version</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h4>WebKit Exploits</h4>
-                    <p>Entry point via the console's web browser</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔑</div>
-                    <h4>Kernel Exploits</h4>
-                    <p>Escalates privileges to kernel level</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📦</div>
-                    <h4>Payload Loader</h4>
-                    <p>Execute payloads after successful exploitation</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🎨</div>
-                    <h4>Customizable</h4>
-                    <p>Multiple themes and layout options</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌐</div>
-                    <h4>Multilingual</h4>
-                    <p>Support for multiple languages</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="footer-content">
-                <p class="footer-text">
-                    ETL Host - A modern PS4 exploit host with neon aesthetics
-                </p>
-                <div class="footer-links">
-                    <a href="https://github.com" class="footer-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </div>
-        </footer>
-    </div>
-
-    <!-- Loading Overlay -->
-    <div class="loading-overlay" id="loadingOverlay">
-        <div class="loader">
-            <div class="loader-ring"></div>
-            <div class="loader-text">LOADING</div>
-        </div>
-    </div>
-
-    <script src="js/sakura.js"></script>
-    <script src="js/main.js"></script>
+<script src="js/sakura.js?v=3"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>
