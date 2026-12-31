@@ -26,7 +26,6 @@
     window.defaultAutoJbTimer = 5;
     window.commonMax = 14.05;
     window.lang = window.lang || {};
-    window.window = window;
 
     window.user = {
         currentLanguage: 'en',
