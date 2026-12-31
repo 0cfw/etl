@@ -1,0 +1,55 @@
+/* ===================================
+   ETL Host LITE - Static Neon Styles
+   No infinite animations (PS4 friendly)
+   =================================== */
+
+.neon-text-primary { color: var(--neon-primary); }
+.neon-text-pink { color: var(--neon-pink); }
+.neon-text-purple { color: var(--neon-purple); }
+
+.neon-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(0, 245, 255, 0.35);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.neon-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border: 1px solid var(--neon-primary);
+    border-radius: 20px;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    color: var(--neon-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.neon-badge.pink {
+    border-color: var(--neon-pink);
+    color: var(--neon-pink);
+}
+
+.neon-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--neon-primary), var(--neon-secondary), transparent);
+}
+
+.box-shadow-neon-primary {
+    box-shadow: 0 0 12px rgba(0, 245, 255, 0.4);
+}
+
+.box-shadow-neon-pink {
+    box-shadow: 0 0 12px rgba(255, 0, 102, 0.4);
+}
+
+.neon-input {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(0, 245, 255, 0.06);
+    border: 1px solid rgba(0, 245, 255, 0.4);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+}

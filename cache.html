@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETL Host - Cache</title>
+    <style>
+        body {
+            background: #0a0a0f;
+            color: #00f5ff;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .box {
+            border: 1px solid #00f5ff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 40px rgba(0, 245, 255, 0.4);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 { font-size: 1.8rem; text-transform: uppercase; letter-spacing: 4px; }
+        p { color: #a0a0b0; }
+        .progress { height: 8px; background: rgba(0,245,255,0.2); border-radius: 4px; overflow: hidden; margin-top: 25px; }
+        .fill { height: 100%; width: 0%; background: linear-gradient(90deg, #00f5ff, #ff00ff); transition: width 0.4s; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>ETL HOST</h1>
+        <p id="message">Preparing offline cache...</p>
+        <div class="progress"><div class="fill" id="fill"></div></div>
+    </div>
+    <script>
+        const message = document.getElementById('message');
+        const fill = document.getElementById('fill');
+        const params = new URLSearchParams(window.location.search);
+        const fw = params.get('fw') || 'all';
+        const steps = [
+            'Loading configuration...',
+            'Caching userland exploit...',
+            'Caching kernel exploit...',
+            'Caching payload...',
+            'Cache complete! You can now go offline.'
+        ];
+        let i = 0;
+        const timer = setInterval(() => {
+            message.textContent = steps[i] || steps[steps.length - 1];
+            fill.style.width = ((i + 1) / steps.length * 100) + '%';
+            i++;
+            if (i >= steps.length) clearInterval(timer);
+        }, 600);
+    </script>
+</body>
+</html>
