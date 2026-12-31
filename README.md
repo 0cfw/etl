@@ -18,24 +18,6 @@
 - **Neon + Japanese UI**: cyan/magenta glow, static grid, sakura petals — no heavy blur/JS loops
 - **Live exploit console** showing real upstream exploit output
 
----
-
-## 🚀 Host on GitHub Pages
-
-1. Create a **Public** repository `ETL-Host-Lite` on GitHub (free GitHub Pages requires public).
-2. Drag **all files and folders** from `ETL-Host-Lite` into the repo uploader and commit.
-   > Includes ~5 MB of real exploit source + HEN `.bin` payloads — commit everything.
-3. **Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save**
-4. Open on your PS4 browser:
-```
-https://YOUR_USERNAME.github.io/ETL-Host-Lite/
-```
-
-> 💡 **Tip:** GitHub Pages is HTTPS. The PS4 browser can run the exploit over HTTPS,
-> but the HEN binloader on port 9090 works best over HTTP (local host or `http://` mirror).
-> On PS4, if the browser prompts about HTTPS, choose to continue.
-
----
 
 ## 📦 Payloads (already bundled)
 
